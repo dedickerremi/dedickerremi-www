@@ -5,6 +5,9 @@
  * rendered, so the page stays coherent while it is incomplete.
  */
 
+export const PROFILE_NAME = "Rémi Dedicker"
+export const PROFILE_IMAGE = "/home-img.jpeg"
+
 /** Labels are translated in lib/dictionaries via `facts[key]`. */
 export type FactKey =
   | "location"

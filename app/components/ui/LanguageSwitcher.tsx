@@ -17,26 +17,22 @@ function pathForLocale(pathname: string, locale: CountryCode) {
   return `/${segments.join("/")}`
 }
 
-export function LanguageSwitcher({ lang }: { lang: CountryCode }) {
+export function LanguageSwitcher({ lang, label }: { lang: CountryCode; label: string }) {
   const pathname = usePathname() ?? `/${lang}`
 
   return (
-    <div className="flex items-center gap-2 font-mono text-label uppercase">
-      {LOCALES.map((locale, index) => (
-        <span key={locale} className="flex items-center gap-2">
-          {index > 0 && <span aria-hidden className="text-rule">/</span>}
-          <Link
-            href={pathForLocale(pathname, locale)}
-            aria-current={locale === lang ? "true" : undefined}
-            className={
-              locale === lang
-                ? "text-ink"
-                : "text-ink-faint transition-colors duration-300 ease-editorial hover:text-accent"
-            }
-          >
-            {locale}
-          </Link>
-        </span>
+    <div className="language-control" role="group" aria-label={label}>
+      {LOCALES.map((locale) => (
+        <Link
+          key={locale}
+          href={pathForLocale(pathname, locale)}
+          hrefLang={locale}
+          lang={locale}
+          aria-label={locale === "en" ? "English" : "Français"}
+          aria-current={locale === lang ? "page" : undefined}
+        >
+          {locale.toUpperCase()}
+        </Link>
       ))}
     </div>
   )

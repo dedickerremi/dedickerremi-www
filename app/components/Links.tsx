@@ -1,3 +1,4 @@
+import { CONTACT } from "@/lib/content/site"
 import Image from "next/image"
 
 type LinksProps = {
@@ -7,12 +8,12 @@ type LinksProps = {
 const PROFILES = [
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/remi-dedicker",
+    href: CONTACT.linkedin,
     icon: "/linkedin.svg",
   },
   {
     label: "GitHub",
-    href: "https://github.com/dedickerremi",
+    href: CONTACT.github,
     icon: "/github.svg",
   },
 ]

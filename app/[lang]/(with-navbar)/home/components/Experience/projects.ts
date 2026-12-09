@@ -177,3 +177,10 @@ export const Xpozer: ProjectType = {
   ],
   gallery: ["/xpozer-logo.png"],
 };
+
+export const SELECTED_WORK = [
+  { project: FrankEnergie, artwork: "project-art-frank" },
+  { project: Xpozer, artwork: "project-art-xpozer" },
+  { project: DowJones, artwork: "project-art-dow" },
+  { project: Tappx, artwork: "project-art-tappx" },
+]

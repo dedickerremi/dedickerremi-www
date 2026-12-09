@@ -5,26 +5,24 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        /* Neutral graphite. Cool, restrained, one functional accent. */
         paper: {
-          DEFAULT: "#FCFCFD",
-          raised: "#F5F5F7",
-          sunken: "#EDEDF0",
+          DEFAULT: "#F6F5EF",
+          raised: "#EEEEE4",
+          sunken: "#E6E7DB",
         },
         ink: {
-          DEFAULT: "#111113",
-          muted: "#5B5B63",
-          faint: "#8B8B94",
+          DEFAULT: "#20241F",
+          muted: "#565C50",
+          faint: "#62685C",
         },
-        rule: "#E3E3E8",
+        rule: "#D9DBCF",
         accent: {
-          DEFAULT: "#1F5EFF",
-          soft: "#4C7FFF",
+          DEFAULT: "#3C5C20",
+          soft: "#587934",
         },
       },
       fontFamily: {
-        /* Swapped in app/[lang]/layout.tsx via TYPE_VARIANT. */
-        display: ["var(--font-display)", "system-ui", "sans-serif"],
+        display: ["var(--font-body)", "system-ui", "sans-serif"],
         sans: ["var(--font-body)", "system-ui", "sans-serif"],
         mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },

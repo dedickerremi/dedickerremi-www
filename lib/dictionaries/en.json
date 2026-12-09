@@ -1,8 +1,12 @@
 {
   "homepage": {
     "jobPosition": "Senior Software Engineer",
-    "headline": "I build scalable, high-impact web platforms across e-commerce, SaaS and media, designing resilient architectures and backend services that scale across regions and teams.",
-    "location": "Based in Amsterdam"
+    "headline": "I build web platforms and backend services that scale across markets and teams.",
+    "location": "Based in Amsterdam",
+    "viewWork": "Explore my work",
+    "portrait": "Portrait of Rémi Dedicker",
+    "description": "Rémi Dedicker is a senior software engineer in Amsterdam who builds scalable web platforms and backend services for e-commerce, SaaS, and media.",
+    "shareImageAlt": "Rémi Dedicker’s name and black-and-white portrait, with dedickerremi.dev."
   },
   "facts": {
     "location": "Based in",
@@ -14,17 +18,22 @@
   },
   "header": {
     "downloadCV": "See my CV",
-    "menu": "Menu"
+    "menu": "Menu",
+    "navigation": "Main navigation",
+    "language": "Language"
   },
   "nav": {
     "experience": "Experience",
     "skills": "Stack",
     "about": "About",
-    "contact": "Contact"
+    "contact": "Contact",
+    "work": "Work"
   },
   "work": {
     "viewProject": "View project",
-    "stack": "Stack"
+    "stack": "Stack",
+    "title": "Selected work",
+    "showStack": "Tech stack"
   },
   "experience": {
     "title": "Experience",
